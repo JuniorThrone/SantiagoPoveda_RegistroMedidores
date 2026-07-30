@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Meter Register</string>
+
+    <string name="new_measurement">New Measurement</string>
+    <string name="save_measurement">Save Measurement</string>
+
+    <string name="previous_reading">Previous Reading</string>
+    <string name="current_reading">Current Reading</string>
+    <string name="date">Date</string>
+
+    <string name="water">Water</string>
+    <string name="electricity">Electricity</string>
+    <string name="gas">Gas</string>
+
+    <string name="previous_reading_label">Previous Reading: %1$s</string>
+    <string name="current_reading_label">Current Reading: %1$s</string>
+    <string name="date_label">Date: %1$s</string>
+
+    <string name="measurement_saved">Measurement saved</string>
+
+</resources>
